@@ -1,0 +1,6 @@
+{
+  "name": "SkySage: Weather Insights",
+  "description": "An AI-powered weather tool that provides real-time data, forecasts, and smart insights about your local conditions.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["AI Insights", "Interactive Forecasts", "Location Search"]
+}
